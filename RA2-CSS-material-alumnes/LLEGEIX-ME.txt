@@ -1,0 +1,35 @@
+ACTIVITAT RA2 - MAQUETACIÓ CSS (Rutes Verdes)
+=============================================
+
+CONTINGUT
+  web-css/index.html      Estructura HTML (no la modifiquis)
+  web-css/css/style.css   Full d'estils buit: aquí treballes
+  web-css/img/            Imatges
+  referencia/             Captura del disseny i captura amb les mides
+
+COLORS
+  Verd    #2f6b47   (logo, banner, títols de les targetes)
+  Gris    #333333   (text i peu)
+  Fons    #f2f2f2   (fons de la pàgina)
+  Blanc   #ffffff   (capçalera i targetes)
+  Vores   #cccccc
+
+TIPOGRAFIA
+  Arial, Helvetica, sans-serif
+
+MIDES
+  Capçalera ... Flexbox (logo a l'esquerra, menú a la dreta)
+                alçada 80px, padding 0 40px, fons blanc
+  Logo ........ 24px, negreta, verd
+  Menú ........ Flexbox, gap 20px
+                enllaços: padding 10px 20px, radi 5px, sense subratllat
+                en passar el ratolí (:hover): fons verd i text blanc
+  Banner ...... fons verd, text blanc i centrat, padding 60px 20px
+                h1 40px, p 20px
+  Contingut ... amplada màxima 1000px, centrat, padding 40px 20px
+                h2 30px, centrat
+  Targetes .... Grid: 3 columnes 1fr, gap 30px
+  Targeta ..... fons blanc, padding 20px, vora 1px #cccccc, radi 10px
+                imatge amb radi 10px, h3 22px verd
+  Peu ......... Flexbox (un text a cada costat), padding 20px 40px,
+                fons #333333, text blanc

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd6a5"/><stop offset="1" stop-color="#fff1e0"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#s)"/>
+<circle cx="450" cy="112" r="36" fill="#fff6d5" opacity=".9"/>
+<polygon points="0,400 0,181 120,139 240,139 360,123 480,188 600,183 600,400" fill="#c7a98c"/>
+<polygon points="0,400 0,260 86,254 171,219 257,261 343,233 429,255 514,249 600,240 600,400" fill="#8f7b6a"/>
+<rect y="328" width="600" height="72" fill="#7fb7d6"/>
+<polygon points="503,346 494,371 511,371" fill="#1f3d2b"/>
+<polygon points="166,309 151,350 180,350" fill="#1f3d2b"/>
+<polygon points="486,339 472,379 500,379" fill="#1f3d2b"/>
+<polygon points="447,346 433,386 461,386" fill="#1f3d2b"/>
+<polygon points="154,348 142,381 166,381" fill="#1f3d2b"/>
+<polygon points="453,336 442,369 464,369" fill="#1f3d2b"/>
+<polygon points="219,333 208,363 229,363" fill="#1f3d2b"/>
+<polygon points="70,340 56,380 84,380" fill="#1f3d2b"/>
+<polygon points="591,339 579,374 604,374" fill="#1f3d2b"/>
+</svg>
